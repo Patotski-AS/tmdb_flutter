@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-3.13%2B%20Dart-02569B?logo=flutter&logoColor=white">
+  <img alt="Flutter" src="https://img.shields.io/badge/Dart-3.13%2B-02569B?logo=flutter&logoColor=white">
   <img alt="Riverpod" src="https://img.shields.io/badge/State-Riverpod%203-6C63FF">
   <img alt="Platforms" src="https://img.shields.io/badge/Platforms-Android%20%7C%20iOS-3DDC84">
   <img alt="Status" src="https://img.shields.io/badge/status-pet%20project-lightgrey">
@@ -146,7 +146,9 @@ tmdb_flutter/
 ├── test/
 ├── android/
 ├── ios/
-└── plan.md                      # Спецификация переноса
+└── docs/
+    ├── plan.md              # Спецификация переноса (SDD)
+    └── screenshots/
 ```
 
 Каталоги `linux/`, `macos/`, `windows/` и `web/` остаются от `flutter create`. Первая версия рассчитана на Android и iOS.
